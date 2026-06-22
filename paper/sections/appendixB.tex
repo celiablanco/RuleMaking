@@ -3,22 +3,22 @@
 The deterministic mass–action equations for the three variables are
 \begin{align}
 \frac{dR}{dt} &= (k_R S_0 - \mu_R) R, \label{eq:Rdot_app} \\
-\frac{dM}{dt} &= (k_M S_0 - \mu_M + k_{\mathrm{fb}} S_0 B)\, M, \label{eq:Mdot_app} \\
-\frac{dB}{dt} &= \rev{\alpha S_0} M - \beta B. \label{eq:Bdot_app}
+\frac{dM}{dt} &= (k_M\textcolor{red}{(1-\gamma)} S_0 - \mu_M + k_{\mathrm{fb}} S_0 B)\, M, \label{eq:Mdot_app} \\
+\frac{dB}{dt} &= \alpha M - \beta B. \label{eq:Bdot_app}
 \end{align}
 The coefficients in front of $R$ and $M$ define the per-capita growth rates
 \[
 \pi_R = k_R S_0 - \mu_R, \qquad
-\pi_M = k_M S_0 - \mu_M + k_{\mathrm{fb}} S_0 B.
+\pi_M = k_M\textcolor{red}{(1-\gamma)} S_0 - \mu_M + k_{\mathrm{fb}} S_0 B.
 \]
 
 Let $N = R + M$ and $y = M/N$. Differentiating $y$ yields
 \[
 \dot y = \frac{N\,\dot M - M\,\dot N}{N^2}.
 \]
-Using $\dot M = \pi_M M$ and $\dot R = \pi_R R$, we obtain
+Using $\dot R = \pi_R R$ and $\dot M = \pi_M M$, we obtain
 \[
-\dot N = \pi_M M + \pi_R R.
+\dot N = \pi_R R + \pi_M M.
 \]
 Substituting into the expression for $\dot y$ and simplifying gives the standard replicator form
 \[
@@ -27,7 +27,7 @@ Substituting into the expression for $\dot y$ and simplifying gives the standard
 
 To connect this with the reduced notation in the main text, we rescale time so that $\pi_R = 1$ and define the parameter combinations
 \[
-s - c = k_M S_0 - \mu_M, \qquad
+s - c = k_M\textcolor{red}{(1-\gamma)} S_0 - \mu_M, \qquad
 p = k_{\mathrm{fb}} S_0.
 \]
 Under this rescaling,
@@ -38,6 +38,6 @@ which matches the functional form of Eq.~\eqref{eq:ydot} once we identify the en
 
 The environmental dynamics follow directly from \eqref{eq:Bdot_app}. Under chemostat-like conditions the total abundance $N$ remains approximately constant, allowing $M = yN$ and therefore
 \[
-\dot E = \rev{\alpha S_0}\, yN - \beta E = \tilde{\alpha}\,y - \beta E,
+\dot E = \alpha\, yN - \beta E = \tilde{\alpha}\,y - \beta E,
 \]
-where $\tilde{\alpha} = \rev{\alpha S_0} N$ is absorbed into the effective production rate. This reproduces the environmental equation used in the main text.
+where $\tilde{\alpha} = \alpha N$ is absorbed into the effective production rate. This reproduces the environmental equation used in the main text.

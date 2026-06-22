@@ -1,0 +1,59 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,citecolor=blue,linkcolor=blue,urlcolor=blue]{hyperref}
+\usepackage{enumitem}
+\setlength{\parskip}{0.8em}
+\setlength{\emergencystretch}{3em}
+\setlength{\parindent}{0pt}
+
+\newcommand{\referee}[1]{\subsection*{#1}}
+\newcommand{\comment}[1]{{\itshape #1}\par}
+
+\title{Response to Reviewers\\[0.5em]
+\large From Rule-Taking to Rule-Making Chemistry: \\
+A Minimal Population-Environment Feedback Model}
+
+\author{Celia Blanco}
+\date{}
+
+\begin{document}
+\maketitle
+
+We thank both referees for their constructive feedback. Below we address each comment in turn. All changes to the manuscript are highlighted in red in the revised version.
+
+% -----------------------------------------------------------------------
+\referee{Referee 1}
+
+\comment{I have read the modifications to the manuscript done by the author, and I am satisfied. I recommend publication.}
+
+\textcolor{blue}{\textbf{Response:} We thank Referee 1 for this positive assessment.}
+
+% -----------------------------------------------------------------------
+\referee{Referee 2}
+
+\comment{The Abstract begins with: ``A key step toward life is the shift from chemistry that merely adapts to its surroundings to chemistry that actively reshapes them.'' This is a bold way to start a paper and it seems to present a novel idea. But it is not clear what is meant by ``environment''. Is it the surrounding landscape (or seascape in the case of a maritime location) or does it include the products of the ``chemistry'' that has gone before? Both are in a sense dynamic systems and both will be influenced by the new chemistry as it appears, but in different ways. The surrounding media may respond to the new chemistry but it will also be changing in geological ways (e.g.\ the pools on tidal beaches may dry out or be displaced, weathering of rocks etc.). The products of chemistry will accumulate in number and diversity so the interactions will be dynamic and expanding. It would seem to be difficult to keep track of all that. Some clarity is provided by the author in the Introduction and a number of published ideas are referenced.}
+
+\textcolor{blue}{\textbf{Response:} We thank the referee for this important point. We agree that ``environment'' is used to mean quite different things, like the geological and hydrological setting, the accumulated products of prior chemistry, or the immediate local physicochemical milieu experienced by replicating molecules. Our model addresses only the last of these (i.e. local physicochemical conditions on the timescale of replication), and the feedback between those conditions and the replicators that modify them. Geological-scale dynamics and broader chemical product accumulation are not meant to be represented by $E$; however, the relaxation term $\beta E$ in Eq.~(5) does implicitly represent the tendency of the local environment to return toward its abiotic baseline in the absence of active modification (see also our response to the second comment below). We have clarified the scope in the Abstract and added a sentence to the Discussion:}
+\begin{quote}
+\ldots chemistry that actively reshapes \textcolor{red}{the local physicochemical conditions that rule its own replication}.
+\end{quote}
+\textcolor{blue}{And a sentence to the Discussion making the distinction explicit for the general reader:}
+\begin{quote}
+\textcolor{red}{It is worth clarifying that $E$ represents local physicochemical conditions on the timescale of replication rather than geological-scale landscape changes or the broader accumulation of chemical diversity; the latter enter the model only implicitly through $\beta$, which sets the rate at which the local environment relaxes back toward its abiotic baseline.}
+\end{quote}
+
+\comment{If we give the author licence to ignore this background dynamic behaviour and focus only on the effect on the environment of ever more chemicals being ushered onto the scene then the model is a good one in that it explains a lot about the emergence of ever more complexity. The author does this in a clear and mathematically correct way. The mathematical model is in fact very neat. On that score the paper is worthy of acceptance, but I would recommend that some statement be made whereby background changes in the environment take place regardless of what dynamic influences new chemicals have on the system.}
+
+\textcolor{blue}{\textbf{Response:} We agree this deserved a more detailed explanation. The $\beta E$ term in Eq.~(5) represents processes that drive $E$ toward its abiotic baseline regardless of what the replicators are doing (that is, exactly the background dynamics described by the referee). We find that $\beta$ is indeed central to the main result, and modifier production must outpace the background decay for any environmental modification to persist (i.e. the threshold $p_\mathrm{eff} > p_c$). We have made this role of $\beta$ explicit in the Model section, with a sentence that states it directly:}
+\begin{quote}
+\ldots and $\beta$ the rate at which environmental conditions relax back toward their abiotic baseline. \textcolor{red}{The decay term $\beta E$ represents background physicochemical processes that act independently of the replicating chemistry; environmental modification can therefore persist only when rule-maker production outpaces this decay.}
+\end{quote}
+
+% -----------------------------------------------------------------------
+\section*{Additional minor clarification (Section~3.3)}
+
+We also took the opportunity to tighten the chemical reaction network in Section~3.3. The modifier-production reaction now uses a distinct precursor $F$ rather than the same substrate $S$ (avoiding a mass-balance ambiguity), and the cost is encoded directly in the replication rate via the factor $(1-\gamma)$. The population-level equations and all results are unaffected.
+
+\end{document}
