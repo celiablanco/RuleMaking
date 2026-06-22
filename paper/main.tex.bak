@@ -5,16 +5,12 @@
 \usepackage{natbib}
 \usepackage{float}
 \usepackage{caption}
-\usepackage{tikz}
 \usepackage{subcaption}
-\usetikzlibrary{arrows.meta}
-\usetikzlibrary{decorations.pathmorphing}
-\usetikzlibrary{calc}
 \usepackage{xcolor}
+\definecolor{red}{rgb}{0,0,0}
 \newcommand{\rev}[1]{#1}
 \usepackage[colorlinks=true,citecolor=blue,linkcolor=blue,urlcolor=blue]{hyperref}
 \usepackage{doi}
-\usepackage{authblk}
 \setlength{\emergencystretch}{1.5em}
 \setlength{\parskip}{0.8em}   % Adjust to taste
 \setlength{\parindent}{0pt}   % Optional: removes indentation
